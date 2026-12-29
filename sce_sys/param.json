@@ -1,0 +1,31 @@
+{
+  "ageLevel": {
+    "US": 0,
+    "default": 0
+  },
+  "applicationCategoryType": 0,
+  "applicationDrmType": "standard",
+  "attribute": 536870912,
+  "attribute2": 0,
+  "attribute3": 4,
+  "conceptId": "12345",
+  "contentBadgeType": 1,
+  "contentId": "UP9000-PPSA77001_00-SUPERPUPPY000000",
+  "contentVersion": "01.000.000",
+  "downloadDataSize": 0,
+  "localizedParameters": {
+    "defaultLanguage": "en-US",
+    "en-US": {
+      "titleName": "SuperPuppy"
+    },
+    "tr-TR": {
+      "titleName": "SuperPuppy"
+    }
+  },
+  "masterVersion": "01.00",
+  "titleId": "PPSA77001",
+  "userDefinedParam1": 0,
+  "userDefinedParam2": 0,
+  "userDefinedParam3": 0,
+  "userDefinedParam4": 0
+}
