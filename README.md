@@ -35,3 +35,4 @@
 - **Developer / Publisher:** PupilStation (Ömer Akay — [@ntroot](https://github.com/ntroot))
 - Original game created by PupilStation. This public repository distributes the official PS5 homebrew releases and metadata (`sce_sys/param.json`, `sce_sys/icon0.png`); full Unity project sources are maintained privately by the author.
 - Third-party font and library notices are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+
